@@ -1,17 +1,16 @@
 {
   "title": "Budgeting Methods Comparison",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for budgeting methods comparison",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Budgeting Methods Comparison",
     "learningObjectives": [
       "TODO: Add learning objectives"

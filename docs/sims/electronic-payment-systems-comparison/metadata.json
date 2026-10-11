@@ -1,17 +1,16 @@
 {
   "title": "Electronic Payment Systems Comparison",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for electronic payment systems comparison",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Electronic Payment Systems Comparison",
     "learningObjectives": [
       "TODO: Add learning objectives"

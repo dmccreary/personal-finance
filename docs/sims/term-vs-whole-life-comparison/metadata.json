@@ -1,17 +1,16 @@
 {
   "title": "Term vs. Whole Life Comparison",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for term vs. whole life comparison",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Term vs. Whole Life Comparison",
     "learningObjectives": [
       "TODO: Add learning objectives"

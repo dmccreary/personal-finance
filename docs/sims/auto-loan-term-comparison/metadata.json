@@ -1,17 +1,16 @@
 {
   "title": "Auto Loan Term Comparison",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for auto loan term comparison",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Auto Loan Term Comparison",
     "learningObjectives": [
       "TODO: Add learning objectives"

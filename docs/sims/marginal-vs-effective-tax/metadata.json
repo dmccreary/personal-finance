@@ -1,17 +1,16 @@
 {
   "title": "Marginal vs. Effective Tax Rate",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for marginal vs. effective tax rate",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Marginal vs. Effective Tax Rate",
     "learningObjectives": [
       "TODO: Add learning objectives"

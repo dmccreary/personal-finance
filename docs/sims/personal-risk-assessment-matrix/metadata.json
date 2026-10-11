@@ -1,17 +1,16 @@
 {
   "title": "Personal Risk Assessment Matrix",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for personal risk assessment matrix",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Personal Risk Assessment Matrix",
     "learningObjectives": [
       "TODO: Add learning objectives"

@@ -1,17 +1,16 @@
 {
   "title": "Asset Allocation by Age",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for asset allocation by age",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Asset Allocation by Age",
     "learningObjectives": [
       "TODO: Add learning objectives"

@@ -1,17 +1,16 @@
 {
   "title": "Compound Interest Growth Comparison",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for compound interest growth comparison",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Compound Interest Growth Comparison",
     "learningObjectives": [
       "TODO: Add learning objectives"

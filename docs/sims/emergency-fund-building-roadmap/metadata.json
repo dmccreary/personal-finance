@@ -1,17 +1,16 @@
 {
   "title": "Emergency Fund Building Roadmap",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for emergency fund building roadmap",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "Emergency Fund Building Roadmap",
     "learningObjectives": [
       "TODO: Add learning objectives"

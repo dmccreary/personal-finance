@@ -1,17 +1,16 @@
 {
   "title": "FDIC Insurance Coverage Scenarios",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "Personal Finance with AI",
   "description": "Interactive MicroSim for fdic insurance coverage scenarios",
   "date": "2026-04-17",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
-      "12"
+      "12",
+      "Undergraduate"
     ],
-    "subjectArea": "Mathematics",
+    "subjectArea": "Finance",
     "topic": "FDIC Insurance Coverage Scenarios",
     "learningObjectives": [
       "TODO: Add learning objectives"
