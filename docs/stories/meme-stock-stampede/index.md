@@ -1,9 +1,9 @@
 ---
 title: "The Meme-Stock Stampede: A Tale of Fundamentals Over FOMO"
 description: A skeptical senior watches her classmates pour lifeguard paychecks into a hyped rocket stock. When it crashes 72%, a retired portfolio manager teaches her to read a 10-K.
-image: /stories/meme-stock-stampede/cover.png
-og:image: /stories/meme-stock-stampede/cover.png
-twitter:image: /stories/meme-stock-stampede/cover.png
+image: stories/meme-stock-stampede/cover.png
+og:image: stories/meme-stock-stampede/cover.png
+twitter:image: stories/meme-stock-stampede/cover.png
 social:
    cards: false
 ---

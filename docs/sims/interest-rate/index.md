@@ -4,6 +4,8 @@ description: The annual average interest rate in the US from 1995 to 2025
 image: sims/interest-rate/interest-rate.png
 og:image: sims/interest-rate/interest-rate.png
 quality_score: 85
+social:
+  cards: false
 ---
 
 # Annual US Interest Rate 1995 to 2025

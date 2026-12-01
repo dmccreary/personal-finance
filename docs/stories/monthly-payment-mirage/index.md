@@ -1,9 +1,9 @@
 ---
 title: "The Monthly Payment Mirage: How Dealers Sell Payments Instead of Cars"
 description: A skeptical high school junior watches her brother drown under a shiny SUV and a retired dealership finance manager teaches her to buy total cost, not a monthly payment.
-image: /stories/monthly-payment-mirage/cover.png
-og:image: /stories/monthly-payment-mirage/cover.png
-twitter:image: /stories/monthly-payment-mirage/cover.png
+image: stories/monthly-payment-mirage/cover.png
+og:image: stories/monthly-payment-mirage/cover.png
+twitter:image: stories/monthly-payment-mirage/cover.png
 social:
    cards: false
 ---

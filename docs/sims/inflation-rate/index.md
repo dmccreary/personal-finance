@@ -4,6 +4,8 @@ description: The annual average inflation rate in the US from 1995 to 2025
 image: sims/inflation-rate/inflation-rate.png
 og:image: sims/inflation-rate/inflation-rate.png
 quality_score: 85
+social:
+  cards: false
 ---
 
 # Annual US Inflation Rate

@@ -1,9 +1,9 @@
 ---
 title: "The Urgent Text Message: A Tale of the Five-Second Pause"
 description: A junior named Nora watches her grandmother nearly fall for a smishing scam. A retired fraud investigator teaches her that urgency is the scammer's only real tool.
-image: /stories/urgent-text-message/cover.png
-og:image: /stories/urgent-text-message/cover.png
-twitter:image: /stories/urgent-text-message/cover.png
+image: stories/urgent-text-message/cover.png
+og:image: stories/urgent-text-message/cover.png
+twitter:image: stories/urgent-text-message/cover.png
 social:
    cards: false
 ---

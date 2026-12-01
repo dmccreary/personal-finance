@@ -1,9 +1,9 @@
 ---
 title: "The Minimum Payment Trap: How a 2% Box Hides a 23-Year Sentence"
 description: A high school senior watches his cousin drown under a store card and a former bank collections agent shows him why the minimum payment is the bank's business plan, not his cousin's exit plan.
-image: /stories/minimum-payment-trap/cover.png
-og:image: /stories/minimum-payment-trap/cover.png
-twitter:image: /stories/minimum-payment-trap/cover.png
+image: stories/minimum-payment-trap/cover.png
+og:image: stories/minimum-payment-trap/cover.png
+twitter:image: stories/minimum-payment-trap/cover.png
 social:
    cards: false
 ---

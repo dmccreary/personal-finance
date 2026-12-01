@@ -1,9 +1,9 @@
 ---
 title: "The For-Profit College Promise: A Tale of the Hidden Denominator"
 description: A senior named Emilio watches his uncle enroll in a 95% job placement program. A community college advisor teaches him to ask one question that every marketing percentage hides.
-image: /stories/for-profit-college-promise/cover.png
-og:image: /stories/for-profit-college-promise/cover.png
-twitter:image: /stories/for-profit-college-promise/cover.png
+image: stories/for-profit-college-promise/cover.png
+og:image: stories/for-profit-college-promise/cover.png
+twitter:image: stories/for-profit-college-promise/cover.png
 social:
    cards: false
 ---

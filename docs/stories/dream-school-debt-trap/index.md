@@ -1,9 +1,9 @@
 ---
-title: The Dream-School Debt Trap: A Tale of Sticker Prices and Net Truth
+title: "The Dream-School Debt Trap: A Tale of Sticker Prices and Net Truth"
 description: When Sophie gets into a $78,000-a-year private college and feels guilty for questioning it, her school counselor shows her what $190,000 in loans looks like as a monthly bill at age 26.
-image: /stories/dream-school-debt-trap/cover.png
-og:image: /stories/dream-school-debt-trap/cover.png
-twitter:image: /stories/dream-school-debt-trap/cover.png
+image: stories/dream-school-debt-trap/cover.png
+og:image: stories/dream-school-debt-trap/cover.png
+twitter:image: stories/dream-school-debt-trap/cover.png
 social:
    cards: false
 ---

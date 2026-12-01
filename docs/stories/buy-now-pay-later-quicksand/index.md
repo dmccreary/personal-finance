@@ -1,9 +1,9 @@
 ---
-title: The Buy-Now-Pay-Later Quicksand: A Tale of Split Payments and Hidden Sums
+title: "The Buy-Now-Pay-Later Quicksand: A Tale of Split Payments and Hidden Sums"
 description: When Devon watches his friend Priya drown in overlapping Klarna, Afterpay, and Affirm payments, a consumer-protection lawyer shows him the hidden running-total math behind "four easy payments."
-image: /stories/buy-now-pay-later-quicksand/cover.png
-og:image: /stories/buy-now-pay-later-quicksand/cover.png
-twitter:image: /stories/buy-now-pay-later-quicksand/cover.png
+image: stories/buy-now-pay-later-quicksand/cover.png
+og:image: stories/buy-now-pay-later-quicksand/cover.png
+twitter:image: stories/buy-now-pay-later-quicksand/cover.png
 social:
    cards: false
 ---

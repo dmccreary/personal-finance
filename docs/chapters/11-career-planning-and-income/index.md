@@ -26,7 +26,7 @@ This chapter builds on concepts from:
 
 - [Chapter 1: Foundational Financial Concepts](../01-foundational-financial-concepts/index.md) - Financial goal setting
 - [Chapter 6: Income and Taxes](../06-income-and-taxes/index.md) - Gross income and employee benefits
-- [Chapter 8: Major Purchases and Loans](../major-purchases-and-loans/index.md) - Negotiation skills
+- [Chapter 8: Major Purchases and Loans](../08-major-purchases-and-loans/index.md) - Negotiation skills
 
 ---
 

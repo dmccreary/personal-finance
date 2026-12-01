@@ -1,6 +1,6 @@
 ---
 title: Compound Interest Growth Comparison
-description: Interactive p5.js for visualization, compound interest formula: A = P(1 + r/12)^(12t) + PMT × (((1 + r/12)^(12t) - 1) / (r/12)) MicroSim for compound interest growth comparison.
+description: "Interactive p5.js for visualization, compound interest formula: A = P(1 + r/12)^(12t) + PMT × (((1 + r/12)^(12t) - 1) / (r/12)) MicroSim for compound interest growth comparison."
 image: /sims/compound-interest-growth-comparison/compound-interest-growth-comparison.png
 og:image: /sims/compound-interest-growth-comparison/compound-interest-growth-comparison.png
 twitter:image: /sims/compound-interest-growth-comparison/compound-interest-growth-comparison.png

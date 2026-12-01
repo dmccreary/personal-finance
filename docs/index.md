@@ -1,8 +1,10 @@
 ---
 title: Personal Finance with AI
 description: A high-school course on personal finance with many MicroSims generated with AI.
-image: img/cover-landscape.png
-og:image: img/cover-landscape.png
+image: img/cover.png
+og:image: img/cover.png
+social:
+  cards: false
 ---
 
 # Personal Finance with AI

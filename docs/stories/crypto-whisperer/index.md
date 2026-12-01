@@ -1,9 +1,9 @@
 ---
 title: "The Crypto Whisperer: How 8% a Month Turns Savers Into Fuel"
 description: A math-club sophomore watches classmates pour their paychecks into a TikTok token and a retired SEC examiner teaches her to ask where the yield actually comes from before she becomes the yield.
-image: /stories/crypto-whisperer/cover.png
-og:image: /stories/crypto-whisperer/cover.png
-twitter:image: /stories/crypto-whisperer/cover.png
+image: stories/crypto-whisperer/cover.png
+og:image: stories/crypto-whisperer/cover.png
+twitter:image: stories/crypto-whisperer/cover.png
 social:
    cards: false
 ---

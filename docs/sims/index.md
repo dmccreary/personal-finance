@@ -12,7 +12,7 @@ Note that many of these charts allow you to hover over a vertical bar to see wha
 - [FICO Credit Score Spectrum](./fico-score-spectrum/index.md)<br/>![](./fico-score-spectrum/fico-credit-spectrium.png)
 - [Inflation Rates for Past 30 Years](./inflation-rate/index.md)<br/>![](./inflation-rate/inflation-rate.png)
 - [Interest Rate for Past 30 Years](./interest-rate/index.md)<br/>![](./interest-rate/interest-rate.png)
-- [Learning Concept Graph](./graph-viewer.html)<br/>![](./learning-graph/graph-viewer.png)
+- [Learning Concept Graph](./learning-graph/graph-viewer.html)<br/>![](./learning-graph/graph-viewer.png)
 - [Social Security](./social-security-crossover/index.md)<br/>![](./social-security-crossover/social-security-crossover.png)
 - [Stock Market Returns for Past 30 Years](./stock-market-returns/index.md)<br/>![](./stock-market-returns/stock-market-returns.png)
 - [US Treasury Bill Rates for Last 30 Years](./t-bills/index.md)<br/>![](./t-bills/t-bills.png)

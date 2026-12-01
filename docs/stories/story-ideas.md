@@ -1,9 +1,9 @@
 ---
 title: Story Ideas for Personal Finance Course
 description: A catalog of twelve graphic-novel fable ideas for teaching personal finance to high school students through critical thinking and skeptical heroes.
-image: /img/mascot/thinking.png
-og:image: /img/mascot/thinking.png
-twitter:image: /img/mascot/thinking.png
+image: img/mascot/thinking.png
+og:image: img/mascot/thinking.png
+twitter:image: img/mascot/thinking.png
 social:
    cards: false
 ---

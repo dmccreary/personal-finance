@@ -1,9 +1,9 @@
 ---
-title: The Overdraft Cascade: A Tale of Default Settings and $4 Coffees
+title: "The Overdraft Cascade: A Tale of Default Settings and $4 Coffees"
 description: When Leo's sister overdrafts her account by four dollars and wakes up owing $175 in fees, a retired bank branch manager reveals how posting order and default opt-ins multiply a single mistake into a cascade.
-image: /stories/overdraft-cascade/cover.png
-og:image: /stories/overdraft-cascade/cover.png
-twitter:image: /stories/overdraft-cascade/cover.png
+image: stories/overdraft-cascade/cover.png
+og:image: stories/overdraft-cascade/cover.png
+twitter:image: stories/overdraft-cascade/cover.png
 social:
    cards: false
 ---

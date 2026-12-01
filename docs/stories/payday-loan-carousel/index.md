@@ -1,9 +1,9 @@
 ---
 title: "The Payday Loan Carousel: A Tale of a Fee That Was Really an Interest Rate"
 description: Tariq needs $400 fast, and a storefront makes it sound like a small fee. A legal-aid attorney shows him the real APR and the rollover trap — a 391% loop many never escape.
-image: /stories/payday-loan-carousel/cover.png
-og:image: /stories/payday-loan-carousel/cover.png
-twitter:image: /stories/payday-loan-carousel/cover.png
+image: stories/payday-loan-carousel/cover.png
+og:image: stories/payday-loan-carousel/cover.png
+twitter:image: stories/payday-loan-carousel/cover.png
 social:
    cards: false
 ---

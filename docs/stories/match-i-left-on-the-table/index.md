@@ -1,9 +1,9 @@
 ---
 title: "The Match I Left on the Table: A Tale of Free Money a First Job Almost Missed"
 description: When Amara starts her first salaried job, a retired HR director shows her that skipping the 401(k) match isn't saving money — it's refusing part of her own paycheck.
-image: /stories/match-i-left-on-the-table/cover.png
-og:image: /stories/match-i-left-on-the-table/cover.png
-twitter:image: /stories/match-i-left-on-the-table/cover.png
+image: stories/match-i-left-on-the-table/cover.png
+og:image: stories/match-i-left-on-the-table/cover.png
+twitter:image: stories/match-i-left-on-the-table/cover.png
 social:
    cards: false
 ---

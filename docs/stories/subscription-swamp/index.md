@@ -1,9 +1,9 @@
 ---
 title: "The Subscription Swamp: A Tale of Tiny Charges That Ate a Paycheck"
 description: A skeptical teen named Kai discovers that forty-one small monthly subscriptions quietly drain $4,668 a year, and learns to ask whether each one still earns its place.
-image: /stories/subscription-swamp/cover.png
-og:image: /stories/subscription-swamp/cover.png
-twitter:image: /stories/subscription-swamp/cover.png
+image: stories/subscription-swamp/cover.png
+og:image: stories/subscription-swamp/cover.png
+twitter:image: stories/subscription-swamp/cover.png
 social:
    cards: false
 ---
