@@ -35,18 +35,16 @@
     "map"
   ],
   "learningObjectives": [
-    "Understand the key concepts of fico credit score spectrum",
-    "Explore fico credit score spectrum through interactive visualization",
-    "Apply knowledge of fico credit score spectrum to solve problems",
-    "Experiment with parameters to observe their effects on fico credit score spectrum"
+    "Identify the five FICO categories and their exact ranges: Poor 300-579, Fair 580-669, Good 670-739, Very Good 740-799, and Exceptional 800-850",
+    "Locate a given score on the 300-850 color-coded spectrum and name the category it falls in",
+    "Explain how a score category affects loan interest rates, apartment approval, insurance premiums, and utility deposits",
+    "Compare the interest cost of a $20,000 car loan taken with Fair credit versus Exceptional credit",
+    "Distinguish a borderline score just below a category cutoff from one just above it and explain why a few points matter"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "assessment",

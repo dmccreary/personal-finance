@@ -40,18 +40,16 @@
     "network"
   ],
   "learningObjectives": [
-    "Understand the key concepts of banking fees impact chart",
-    "Explore banking fees impact chart through interactive visualization",
-    "Apply knowledge of banking fees impact chart to solve problems",
-    "Experiment with parameters to observe their effects on banking fees impact chart"
+    "Compare the annual fee totals of the three profiles: fee-aware ($10), average ($280), and fee-heavy ($694)",
+    "Distinguish the four stacked fee categories - monthly maintenance, overdraft, ATM, and other - by their color segments",
+    "Identify which fee category contributes the largest share of the fee-heavy user's yearly total",
+    "Evaluate avoidance strategies such as minimum daily balance, direct deposit, student accounts, and in-network ATMs against each fee category",
+    "Calculate the roughly $684 a year a student recovers by moving from fee-heavy to fee-aware banking habits"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "reference",

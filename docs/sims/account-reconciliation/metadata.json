@@ -70,18 +70,16 @@
     "simulation"
   ],
   "learningObjectives": [
-    "Understand the key concepts of interactive account reconciliation process",
-    "Explore interactive account reconciliation process through interactive visualization",
-    "Apply knowledge of interactive account reconciliation process to solve problems",
-    "Experiment with parameters to observe their effects on interactive account reconciliation process"
+    "Sequence the reconciliation workflow from downloading the bank statement through gathering records, comparing the beginning balance, and checking each transaction line by line",
+    "Verify that last month's ending balance equals this month's beginning balance and explain what a mismatch signals",
+    "Distinguish discrepancy causes - forgotten transactions, pending items, duplicate charges, bank errors, and unauthorized charges",
+    "Decide at the error-versus-fraud branch whether to correct personal records or call the bank's fraud department immediately",
+    "Calculate the expected ending balance from the beginning balance plus deposits minus withdrawals and fees"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "worked-example",

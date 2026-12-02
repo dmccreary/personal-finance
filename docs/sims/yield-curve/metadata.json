@@ -41,18 +41,16 @@
     "timeline"
   ],
   "learningObjectives": [
-    "Understand the key concepts of us treasury yield curve spread chart",
-    "Explore us treasury yield curve spread chart through interactive visualization",
-    "Apply knowledge of us treasury yield curve spread chart to solve problems",
-    "Experiment with parameters to observe their effects on us treasury yield curve spread chart"
+    "Explain that the charted spread is the 10-year Treasury yield minus the 2-year Treasury yield, and that a value below the zero line means the curve is inverted",
+    "Distinguish green positive-spread bars representing normal upward-sloping curves from red negative-spread bars representing inversions",
+    "Trace how each inversion on the chart relates to the shaded recession periods of 2001, 2007-2009, and 2020",
+    "Predict the economic conditions implied when the 2-year yield rises above the 10-year yield",
+    "Evaluate the reliability of yield curve inversion as a recession indicator by comparing the spread against the purple historical average line"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "guided-discovery",

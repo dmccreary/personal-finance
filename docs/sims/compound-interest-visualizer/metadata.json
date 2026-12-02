@@ -39,18 +39,16 @@
     "simulation"
   ],
   "learningObjectives": [
-    "Understand the key concepts of compound interest visualizer",
-    "Explore compound interest visualizer through interactive visualization",
-    "Apply knowledge of compound interest visualizer to solve problems",
-    "Experiment with parameters to observe their effects on compound interest visualizer"
+    "Calculate the future value of a principal such as $5,000 at 6% over 20 years using the compound interest formula",
+    "Distinguish compound interest, which earns interest on accumulated interest, from simple interest on the original principal only",
+    "Compare the ending balances produced by 3%, 5%, and 7% rates held over a 30-year period",
+    "Apply the Rule of 72 to estimate the doubling time implied by the rate set on the interest slider",
+    "Explain why the growth curve steepens in later years and why starting to save early matters so much"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "reference",

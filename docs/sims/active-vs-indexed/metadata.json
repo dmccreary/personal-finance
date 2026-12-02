@@ -41,18 +41,16 @@
     "simulation"
   ],
   "learningObjectives": [
-    "Understand the key concepts of active vs indexed fund comparison",
-    "Explore active vs indexed fund comparison through interactive visualization",
-    "Apply knowledge of active vs indexed fund comparison to solve problems",
-    "Experiment with parameters to observe their effects on active vs indexed fund comparison"
+    "Compare the red actively-managed growth curve against the green zero-fee index curve to read the dollars lost to fees",
+    "Predict how raising the annual fee from 0.5% to 2.0% changes the final balance of an initial investment over the chosen period",
+    "Explain why a fee is charged on the whole balance each year, so its cost compounds instead of staying fixed",
+    "Calculate the percentage difference between the two final values and relate it to the fee and the number of years held",
+    "Evaluate whether a higher market return (5%, 7%, 10%) makes fees more or less costly in absolute dollars"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "reference",

@@ -36,18 +36,16 @@
     "simulation"
   ],
   "learningObjectives": [
-    "Understand the key concepts of college loan payback calculator",
-    "Explore college loan payback calculator through interactive visualization",
-    "Apply knowledge of college loan payback calculator to solve problems",
-    "Experiment with parameters to observe their effects on college loan payback calculator"
+    "Calculate total borrowed principal from the years-in-college slider (1 to 6) and the cost-per-year slider ($1K to $120K)",
+    "Predict how many years and months repayment takes at a given monthly payment and interest rate near the 6.53% undergraduate average",
+    "Analyze how raising the interest rate from 3.7% to 6.5% lengthens payback time when the monthly payment is held constant",
+    "Determine the monthly payment needed to clear the balance within a target number of years",
+    "Compare the debt load of a $57,000-per-year private college against a $10,000-to-$15,000-per-year trade school program"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "assessment",

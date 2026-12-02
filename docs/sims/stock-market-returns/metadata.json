@@ -35,18 +35,16 @@
     "interactive-demo"
   ],
   "learningObjectives": [
-    "Understand the key concepts of historical stock market returns",
-    "Explore historical stock market returns through interactive visualization",
-    "Apply knowledge of historical stock market returns to solve problems",
-    "Experiment with parameters to observe their effects on historical stock market returns"
+    "Identify the S&P 500's best and worst years between 1995 and 2024 from the bar chart, such as the -38.49% loss in 2008 and the +34.11% gain in 1995",
+    "Explain how specific economic events shown in the hover tooltips, including the dot-com bust, the 2008 financial crisis, and the COVID-19 shock, drove that year's annual return",
+    "Calculate the average annual return across a chosen span of years and compare it to any single year's return",
+    "Analyze the frequency and magnitude of negative return years to describe stock market volatility",
+    "Evaluate why a long-term holding period reduces the impact of individual down years on total return"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "reference",

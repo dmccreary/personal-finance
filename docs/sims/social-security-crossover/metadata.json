@@ -43,18 +43,16 @@
     "timeline"
   ],
   "learningObjectives": [
-    "Understand the key concepts of social security benefits calculator",
-    "Explore social security benefits calculator through interactive visualization",
-    "Apply knowledge of social security benefits calculator to solve problems",
-    "Experiment with parameters to observe their effects on social security benefits calculator"
+    "Explain how claiming before Full Retirement Age (67) permanently reduces benefits while delaying to 70 adds 8% delayed retirement credits per year",
+    "Locate the crossover point on the chart where cumulative benefits from delaying overtake those from claiming early, typically in the late 70s to early 80s",
+    "Predict how raising the projected life expectancy shifts which claiming age yields the largest lifetime total",
+    "Analyze how a higher assumed investment return on early benefits pushes the breakeven age later or removes it entirely",
+    "Evaluate a claiming-age recommendation for a given person's health, savings, and longevity risk"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "reference",

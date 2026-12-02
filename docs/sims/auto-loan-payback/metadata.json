@@ -39,18 +39,16 @@
     "simulation"
   ],
   "learningObjectives": [
-    "Understand the key concepts of auto loan payback calculator",
-    "Explore auto loan payback calculator through interactive visualization",
-    "Apply knowledge of auto loan payback calculator to solve problems",
-    "Experiment with parameters to observe their effects on auto loan payback calculator"
+    "Calculate the monthly payment on a $22,500 auto loan at 7% using PMT = P x [r(1+r)^n] / [(1+r)^n - 1]",
+    "Compare the total interest paid on a 36-month term against a 72-month term for the same purchase price",
+    "Identify the underwater period on the dual-axis graph where the loan balance line stays above the car value line",
+    "Predict how raising the down payment shortens or eliminates the time spent underwater",
+    "Explain why 20% first-year depreciation followed by 15% per year outpaces early principal reduction on a long loan"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "reference",

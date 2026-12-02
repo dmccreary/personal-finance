@@ -38,18 +38,16 @@
     "timeline"
   ],
   "learningObjectives": [
-    "Understand the key concepts of annual us interest rate for prior 30 years",
-    "Explore annual us interest rate for prior 30 years through interactive visualization",
-    "Apply knowledge of annual us interest rate for prior 30 years to solve problems",
-    "Experiment with parameters to observe their effects on annual us interest rate for prior 30 years"
+    "Identify the near-zero Federal Funds rate era of 2009-2015 and the aggressive hikes beginning in 2022 on the 1995-2025 chart",
+    "Use the year-range sliders to isolate a period such as the dot-com bust or the 2020 pandemic cut and describe the rate movement",
+    "Compare each year's bar against the dashed 30-year average line to judge whether rates were historically high or low",
+    "Explain how the Federal Reserve raises or lowers the Federal Funds rate in response to inflation, unemployment, and market stability",
+    "Predict how a rate hike changes the cost of a mortgage and the yield on a savings account"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "reference",

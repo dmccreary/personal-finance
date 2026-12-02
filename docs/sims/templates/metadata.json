@@ -38,9 +38,10 @@
     "map"
   ],
   "learningObjectives": [
-    "Understand the mathematical concept of personal finance  template",
-    "Apply personal finance  template to solve problems",
-    "Visualize and interpret personal finance  template relationships"
+    "Identify the standard p5.js MicroSim canvas regions, separating the drawing area of height drawHeight from the control strip of height controlHeight",
+    "Explain why canvasWidth is derived from canvasHeight times the 1.91 Open Graph aspect ratio",
+    "Trace how setup() creates the canvas and parents it to the page's main element so the sketch runs unchanged in the p5.js editor",
+    "Design a new MicroSim by copying this template and replacing the draw() body with sketch-specific shapes and controls"
   ],
   "pedagogical": {
     "pattern": "guided-discovery",

@@ -36,18 +36,16 @@
     "interactive-demo"
   ],
   "learningObjectives": [
-    "Understand the key concepts of annual us inflation rate",
-    "Explore annual us inflation rate through interactive visualization",
-    "Apply knowledge of annual us inflation rate to solve problems",
-    "Experiment with parameters to observe their effects on annual us inflation rate"
+    "Identify the highest and lowest annual US inflation years on the 1995-2025 chart",
+    "Explain how the Consumer Price Index measures the year-over-year change in a basket of prices",
+    "Calculate how much purchasing power $100 from 1995 retains today given the plotted annual rates",
+    "Calculate the real return on a savings account earning 2% while inflation runs at 4%",
+    "Compare inflation during recession years against growth years and relate the pattern to economic conditions"
   ],
   "bloomsTaxonomy": [
-    "Remember",
     "Understand",
     "Apply",
-    "Analyze",
-    "Evaluate",
-    "Create"
+    "Analyze"
   ],
   "pedagogical": {
     "pattern": "reference",
